@@ -16,7 +16,7 @@ python3.12 -m venv .venv
 ```bash
 mkdir -p ~/.config/dynasty-mcp
 cp examples/config.toml ~/.config/dynasty-mcp/config.toml
-# Edit ~/.config/dynasty-mcp/config.toml and set sleeper.username (and optionally league_id)
+# Edit ~/.config/dynasty-mcp/config.toml and set sleeper.username (and sleeper.league_id, which is required if your account is in more than one league: startup exits with "Ambiguous league" otherwise)
 ```
 
 ## Register with Claude Code
@@ -34,7 +34,7 @@ Add to `~/.claude.json` (or your project's `.claude/mcp.json`):
 }
 ```
 
-Restart Claude Code. The `dynasty` server should appear and expose 11 tools.
+Restart Claude Code. The `dynasty` server should appear and expose 13 tools.
 
 ## Tools
 
